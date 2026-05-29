@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang hướng dẫn đọc URL</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #0d1117;
+      color: #e6edf3;
+      max-width: 650px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #58a6ff;
+      border-bottom: 2px solid #21262d;
+      padding-bottom: 12px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #8b949e;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .url-sample {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-left: 3px solid #58a6ff;
+      border-radius: 6px;
+      padding: 14px 18px;
+      font-family: monospace;
+      font-size: 15px;
+      margin-bottom: 28px;
+      word-break: break-all;
+    }
+
+    ol {
+      padding-left: 20px;
+      counter-reset: steps;
+      list-style: none;
+    }
+
+    ol li {
+      counter-increment: steps;
+      padding: 14px 16px 14px 48px;
+      margin-bottom: 10px;
+      background: #161b22;
+      border: 1px solid #21262d;
+      border-radius: 6px;
+      position: relative;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    ol li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 14px;
+      top: 14px;
+      background: #58a6ff;
+      color: #0d1117;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: bold;
+      font-family: monospace;
+    }
+
+    ol li strong { color: #58a6ff; }
+
+    code {
+      background: #0d1117;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 13px;
+      color: #d2a8ff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hướng dẫn đọc URL</h1>
+  <p class="subtitle">5 bước để hiểu cấu trúc của một địa chỉ web</p>
+
+  <div class="url-sample">https://example.com/products/list?page=2#top</div>
+
+  <ol>
+    <li>
+      <strong>Xác định Protocol</strong><br>
+      Phần đầu tiên trước dấu <code>://</code> là giao thức. Ví dụ: <code>https</code> — giao thức bảo mật, mã hóa dữ liệu truyền đi.
+    </li>
+    <li>
+      <strong>Đọc Domain</strong><br>
+      Phần sau <code>://</code> đến dấu <code>/</code> đầu tiên là tên miền. Ví dụ: <code>example.com</code> — địa chỉ máy chủ lưu trữ website.
+    </li>
+    <li>
+      <strong>Theo dõi Path</strong><br>
+      Phần sau tên miền đến dấu <code>?</code> hoặc <code>#</code> là đường dẫn. Ví dụ: <code>/products/list</code> — chỉ đến trang cụ thể trên máy chủ.
+    </li>
+    <li>
+      <strong>Đọc Query String</strong><br>
+      Phần bắt đầu bằng <code>?</code> là tham số truy vấn. Ví dụ: <code>?page=2</code> — truyền dữ liệu lên máy chủ, nhiều tham số nối bằng <code>&amp;</code>.
+    </li>
+    <li>
+      <strong>Nhận ra Fragment</strong><br>
+      Phần bắt đầu bằng <code>#</code> là anchor. Ví dụ: <code>#top</code> — trỏ đến phần tử có <code>id="top"</code> trong trang, không gửi lên máy chủ.
+    </li>
+  </ol>
+
+</body>
+</html>
